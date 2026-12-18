@@ -1,0 +1,208 @@
+body {
+    background-color: #090b14;
+    background-image: radial-gradient(circle at top right, #161d3a 0%, #090b14 55%);
+    color: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.navbar-espacial {
+    background-color: rgba(15, 20, 40, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 242, 254, 0.2);
+}
+
+.texto-ciano {
+    color: #00f2fe;
+}
+
+.texto-suave {
+    color: #94a3b8;
+}
+
+.hero-espacial {
+    background: linear-gradient(135deg, #131936 0%, #0d1226 100%);
+    border: 1px solid rgba(0, 242, 254, 0.25);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card-noticia {
+    background-color: #11162b;
+    border: 1px solid #1e294b;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-noticia:hover {
+    transform: translateY(-5px);
+    border-color: #00f2fe;
+    box-shadow: 0 10px 25px rgba(0, 242, 254, 0.15);
+}
+
+.capa-placeholder {
+    height: 200px;
+    background: linear-gradient(45deg, #0f172a, #1e293b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #1e294b;
+}
+
+.badge-categoria {
+    background-color: rgba(0, 242, 254, 0.12);
+    color: #00f2fe;
+    border: 1px solid rgba(0, 242, 254, 0.35);
+    font-weight: 500;
+}
+
+.caixa-escura {
+    background-color: #11162b;
+    border: 1px solid #1e294b;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.form-control, .form-select {
+    background-color: #090b14;
+    border: 1px solid #28355e;
+    color: #ffffff;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #090b14;
+    border-color: #00f2fe;
+    color: #ffffff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 242, 254, 0.2);
+}
+
+.btn-ciano {
+    background-color: #00f2fe;
+    border-color: #00f2fe;
+    color: #090b14;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-ciano:hover {
+    background-color: #38bdf8;
+    border-color: #38bdf8;
+    color: #090b14;
+}
+
+.footer-espacial {
+    background-color: #0d1122;
+    border-top: 1px solid #1e294b;
+}
+
+.botao-instalar {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 1050;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.galeria-hero {
+    overflow: hidden;
+}
+
+.galeria-hero-imagem {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 1px solid rgba(0, 242, 254, 0.25);
+}
+
+.card-foguetao {
+    overflow: hidden;
+    border: 1px solid #1e294b;
+    border-radius: 1.25rem;
+    background: #11162b;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-foguetao:hover {
+    transform: translateY(-5px);
+    border-color: #00f2fe;
+    box-shadow: 0 12px 28px rgba(0, 242, 254, 0.12);
+}
+
+.foto-foguetao {
+    height: 245px;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background: #090b14;
+}
+
+.foto-foguetao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease;
+}
+
+.card-foguetao:hover .foto-foguetao img {
+    transform: scale(1.04);
+}
+
+.foto-abrir {
+    position: absolute;
+    right: 0.85rem;
+    bottom: 0.85rem;
+    padding: 0.45rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(9, 11, 20, 0.85);
+    color: #fff;
+    font-size: 0.8rem;
+}
+
+.facto-foguetao {
+    min-height: 3.2rem;
+    padding: 0.75rem;
+    border: 1px solid rgba(0, 242, 254, 0.18);
+    border-radius: 0.75rem;
+    background: rgba(0, 242, 254, 0.05);
+    color: #dbeafe;
+    font-size: 0.88rem;
+}
+
+.nota-galeria {
+    border: 1px solid rgba(0, 242, 254, 0.2);
+    background: rgba(17, 22, 43, 0.8);
+    color: #94a3b8;
+}
+
+.item-foguetao[hidden] {
+    display: none !important;
+}
+
+.secao-organizacao {
+    scroll-margin-top: 6rem;
+}
+
+.cabecalho-organizacao {
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(0, 242, 254, 0.22);
+}
+
+.modelos-foguetao {
+    min-height: 2.75rem;
+    color: #e2e8f0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.atalhos-organizacoes {
+    position: sticky;
+    top: 5.2rem;
+    z-index: 5;
+    padding: 0.75rem;
+    border: 1px solid rgba(0, 242, 254, 0.16);
+    border-radius: 999px;
+    background: rgba(9, 11, 20, 0.92);
+    backdrop-filter: blur(10px);
+}
+
